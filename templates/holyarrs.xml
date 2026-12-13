@@ -46,5 +46,4 @@ Unraid tips: keep /config on a direct pool path such as /mnt/cache/appdata/holya
   <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User id HolyArrs runs as." Type="Variable" Display="advanced" Required="false" Mask="false">99</Config>
   <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group id HolyArrs runs as." Type="Variable" Display="advanced" Required="false" Mask="false">100</Config>
   <Config Name="UMASK" Target="UMASK" Default="022" Mode="" Description="Permission bits new files leave out. 002 lets the group write." Type="Variable" Display="advanced" Required="false" Mask="false">022</Config>
-  <Config Name="TZ" Target="TZ" Default="America/New_York" Mode="" Description="Your time zone." Type="Variable" Display="advanced" Required="false" Mask="false">America/New_York</Config>
 </Container>
