@@ -97,6 +97,8 @@ https://raw.githubusercontent.com/HolyArrs/HolyArrs-Templates/main/templates/hol
 
 There is no time zone setting: HolyArrs uses the one Unraid gives every container, from **Settings > Date and Time**.
 
+**Installed before 13 December 2026?** Your container still has the old `TZ` entry. Edit the container, open **Show more settings**, remove **TZ** (clearing the box is not enough) and press **Apply**.
+
 <a id="tips"></a>
 ## 💡 Unraid tips
 
